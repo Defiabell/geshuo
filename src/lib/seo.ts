@@ -3,7 +3,7 @@
 // The Person block is copied verbatim from the owner's site-wide spec rather
 // than referenced by @id alone, so a crawler that never fetches defiabell.com
 // still gets a complete author node.
-export const SITE_URL = 'https://geshuo.defiabell.com/';
+export const SITE_URL = 'https://crosstalk.defiabell.com/';
 export const SITE_NAME = '各说各话';
 /**
  * Default <meta name="description"> (Base.astro) and the WebSite JSON-LD description.

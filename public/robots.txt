@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://geshuo.defiabell.com/sitemap-index.xml
+Sitemap: https://crosstalk.defiabell.com/sitemap-index.xml

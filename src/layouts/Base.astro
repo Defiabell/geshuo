@@ -37,7 +37,7 @@ const isHome = path === '/';
 // startsWith 让 /record/debt/ 也算在 /record/ 上。'/' 故意不进 NAV，
 // 否则它会 startsWith 匹配全站每一页。
 const isCurrent = (href: string) => path === href || path.startsWith(href);
-// 正式地址是 geshuo.defiabell.com（astro.config 的 site）。旧的 geshuo.pages.dev 还在服务，
+// 正式地址是 crosstalk.defiabell.com（astro.config 的 site）。旧的 geshuo.pages.dev 还在服务，
 // 每一页都要明说自己的正本在哪，否则搜索引擎会把两个域名当成两份内容。
 const canonical = new URL(path, Astro.site).href;
 // 分享卡：全站一张（public/og.png，由 scripts/og.py 生成）。微信／Slack／X 抓的是
@@ -131,7 +131,7 @@ const graph = jsonLdString({
       {/* 版权脚：这个站是 defiabell.com 下的一个项目，每页都说一声，回得去 */}
       <footer class="colophon">
         <p>作者 Jinkun · <a href="https://defiabell.com">defiabell.com</a></p>
-        <p class="more">更多作品：<a href="https://fangzhi.defiabell.com/">方志</a>（城市历史时间轴） · <a href="https://mythmesh.defiabell.com/">mythmesh</a>（山海经异兽图鉴） · <a href="https://shiling.defiabell.com/">食灵·列传</a>（青丘幼兽修成异兽的文字游戏）</p>
+        <p class="more">更多作品：<a href="https://fangzhi.defiabell.com/">方志</a>（城市历史时间轴） · <a href="https://mythmesh.defiabell.com/">mythmesh</a>（山海经异兽图鉴） · <a href="https://food-spirits.defiabell.com/">食灵·列传</a>（青丘幼兽修成异兽的文字游戏）</p>
       </footer>
     </div>
   </body>

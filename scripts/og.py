@@ -28,7 +28,7 @@ SANS = "/System/Library/Fonts/Hiragino Sans GB.ttc"  # index 0 = W3
 
 WORDMARK = "各说各话"
 TAGLINE = "同一出戏，各地各演一遍。"
-DOMAIN = "geshuo.defiabell.com"
+DOMAIN = "crosstalk.defiabell.com"
 
 # --- palette.ts, verbatim -------------------------------------------------
 HUE_PATH = [243.1, 269.5, 329.3, 386.8, 403.5]
